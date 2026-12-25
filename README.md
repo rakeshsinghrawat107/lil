@@ -57,7 +57,7 @@ This web-based decision-support system manages cultural committee volunteers and
 ### Step 1: Configure Environment Variables
 Copy `.env.example` to `.env` and fill in your Supabase connection URL:
 ```ini
-DATABASE_URL=postgresql://postgres.ssmzoukesrdsgdvglhyx:Kingpin0707seryvhabw@aws-0-eu-north-1.pooler.supabase.com:6543/postgres?sslmode=require
+DATABASE_URL=postgresql://postgres.ssmzoukesrdsgdvglhyx:[YOUR-PASSWORD]@aws-0-eu-north-1.pooler.supabase.com:6543/postgres?sslmode=require
 SECRET_KEY=96fe1f4dfbbf15dcf02fede4cd3c361004c0f05a09c2486d
 PORT=5000
 ```
